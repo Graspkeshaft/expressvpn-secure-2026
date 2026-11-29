@@ -6,6 +6,7 @@
 It offers fast servers in over 100 countries, strong encryption, a strict no-logs policy, and additional tools such as ad/tracker blocking and a privacy-focused AI assistant. Suitable for streaming, browsing, remote work and everyday online protection across multiple devices.
 
 ---
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 ### Key Features
 
